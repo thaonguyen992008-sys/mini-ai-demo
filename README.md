@@ -9,13 +9,13 @@
 
 **Team members:**
 
-| Number | Name | Student ID | GitHub Username |
-|:---:|---|:---:|---|
-| 1 | Nguyen Van Nghi | 1820262352 | NguyenVanNghi |
-| 2 | Tran Khanh Quyen | 1820262358 | TranKhanhQuyen |
-| 3 | Le Xuan Mai | 1820262052 | Mai241 |
-| 4 | Tran Thao Nguyen | 1820262325 | Thao Nguyen |
-| 5 | Nguyen Tran Khanh Ngoc | 1820262330 | ngtrankhanhngoc08 |
+| Number | Name | GitHub Username |
+|:---:|---|---|
+| 1 | Nguyen Van Nghi | NguyenVanNghi |
+| 2 | Tran Khanh Quyen | TranKhanhQuyen |
+| 3 | Le Xuan Mai | Mai241 |
+| 4 | Tran Thao Nguyen | thaonguyen992008-sys |
+| 5 | Nguyen Tran Khanh Ngoc | ngtrankhanhngoc08 |
 
 ---
 
@@ -75,37 +75,63 @@ The module combines different learning methods to make AI concepts easier to und
 
 ### 7. Learning Resources
 
-| Resource | Description | Link |
+| Resource | Description | Location |
 |---|---|---|
-| Study Guide | Detailed learning materials for beginners | [Explore](./Study-Guide.md/) |
-| Test Bank | Practice questions and answer explanations | [Explore](./Test-Bank.md/) |
-| PDF Versions | Study Guide and Test Bank PDFs | [Study Guide PDF](./pdf/AI-Overview-Study-Guide.pdf) · [Test Bank PDF](./pdf/AI-Overview-Test-Bank.pdf) |
-| PPT Slides | Presentation materials | [Explore](.(AI_Overview_Presentation_v5_red.pptx)) |
-| Video Tutorials | Video lessons and demonstrations | [Explore](./Video-Tutorials/) |
-| Supplements | Additional learning activities | [Explore](./Supplements/) |
+| Study Guide | Main learning text: 9 topics with explanations, figures, self-checks, glossary, practice exam with answers | [Study-Guide.md](Study-Guide.md) |
+| Topic notes | Detailed notes for each topic, with worked examples, activities and answers | [docs/](docs/) (01–09) |
+| Test Bank | 100 questions (True/False, multiple choice, matching, figure-based, open-ended) with answer key | [Test-Bank.md](Test-Bank.md) |
+| PDF of all Markdown | README + 9 topics + Study Guide + Test Bank in one file | [pdf/AI-Overview-Final-Markdown-Content.pdf](pdf/AI-Overview-Final-Markdown-Content.pdf) |
+| PPT Slides | 39 slides for classroom teaching | [旺仔牛奶_Stage3_FinalPPT.pptx](旺仔牛奶_Stage3_FinalPPT.pptx) |
+| Video Tutorial | Animated video tutorial | Submitted under the Video Tutorial assignment (not stored in this repository) |
 
 ---
 
 ## C. How to Use This Repository
 
-1. Start with the Study Guide to understand the fundamental concepts.
-2. Explore the interactive activities and practical examples.
-3. Review the PPT Slides to reinforce important knowledge.
-4. Watch the Video Tutorials for visual explanations and demonstrations.
-5. Complete the Test Bank to evaluate your understanding.
+**Start here:** open [Study-Guide.md](Study-Guide.md).
+
+Recommended reading order:
+
+1. Read the Study Guide, one topic per session (Topics 1 → 9).
+2. For more detail or extra activities on a topic, open its file in [docs/](docs/).
+3. Review with the PPT slides and watch the video tutorial (submitted separately).
+4. Test yourself with the [Test Bank](Test-Bank.md); every answer cites the Study Guide section that explains it, e.g. (4.7).
+
+**Note on section numbers:** the Test Bank cites the section numbers of the Study Guide. The files in `docs/` use their own numbering.
+
+### Folder structure
+
+```
+README.md                      this file – start here
+Study-Guide.md                 main learning text (Topics 1–9)
+Test-Bank.md                   100 questions with answer key
+docs/                          detailed notes, one file per topic (01–09)
+images/                        all pictures used in the Markdown files
+  study-guide/                 figures of the Study Guide
+  test-bank/                   figures of the Test Bank
+pdf/                           PDF copy of all Markdown content
+旺仔牛奶_Stage3_FinalPPT.pptx    slides
+```
+
+All images are stored in `images/` and linked with relative paths, so the Markdown files display correctly after download.
 
 ---
 
-## D. Project Progress
+## D. Final Version and Known Limitations
 
-| Component | Status |
-|---|:---:|
-| Shared Markdown Content V2.0 | Complete |
-| Study Guide | Complete |
-| Test Bank | Complete |
-| PPT Slides | Complete |
-| Video Tutorials | Complete |
-| Quality Review | In Progress |
+| Item | Status |
+|---|---|
+| Version | Stage 3 final (30 November 2026) |
+| Latest commit | *(write the commit ID here after the final upload)* |
+| Shared Markdown content (README, 9 topics, Study Guide, Test Bank) | Complete |
+| PDF of the Markdown content | Complete – `pdf/AI-Overview-Final-Markdown-Content.pdf` |
+| PPT Slides | Complete – in this repository and submitted under the PPT assignment |
+| Video Tutorial | Complete – submitted under the Video Tutorial assignment (video files are not stored here) |
+
+**Known limitations**
+
+- The files in `docs/` and the Study Guide use different section numbers; the Test Bank follows the Study Guide.
+- Video files are not stored in this repository; they are submitted under the Video Tutorial assignment.
 
 ---
 
@@ -123,7 +149,7 @@ Finally, we acknowledge the researchers, educational institutions, and organizat
 
 ---
 
-*Note: All references should be checked against the actual content used in the project. AI-assisted materials were reviewed and adapted by the team.*
+*AI-assisted materials were reviewed, checked and adapted by the team.*
 
 ## 1. References
 
@@ -172,10 +198,3 @@ The following sources provide background information and support the learning co
 We would like to express our sincere gratitude to our instructor for providing guidance, instructions, and valuable feedback throughout the development of this AI Overview project.
 
 We also appreciate the contributions and collaboration of all team members in researching, writing, reviewing, and developing the nine learning topics.
-
-### AI Tools and Technical Support
-
-
-
-
-
