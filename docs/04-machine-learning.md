@@ -44,8 +44,15 @@ Reinforcement Learning involves an agent taking actions in an environment and re
 #### 4.7 Generalization, overfitting, and data quality
 A model should work on new examples, not merely memorize training data. Overfitting occurs when a model performs well on training examples but poorly on unseen data because it has learned details that do not generalize. Data can also be incomplete, outdated, unbalanced, mislabeled, or unrepresentative. These issues can make predictions unreliable or unfair.
 
+The opposite problem is **underfitting**: the model is too simple to capture the pattern, so it performs poorly on both training and test data.
+
 #### 4.8 Model evaluation
 Accuracy is the proportion of predictions that are correct, but it can mislead when one category is much more common than another. Precision asks, among items predicted positive, how many were truly positive. Recall asks, among all truly positive items, how many the model found. The appropriate metric depends on the consequences of different errors.
+
+**Worked calculation (same numbers as slide 17).** A spam filter is tested on 100 emails: 8 true positives (TP), 2 false positives (FP), 2 false negatives (FN) and 88 true negatives (TN).
+- Accuracy = (TP + TN) ÷ all = (8 + 88) ÷ 100 = 96%
+- Precision = TP ÷ (TP + FP) = 8 ÷ (8 + 2) = 80%
+- Recall = TP ÷ (TP + FN) = 8 ÷ (8 + 2) = 80%
 
 ### Worked Example
 Imagine training a spam classifier. The dataset contains example emails labelled “spam” or “not spam.” The model may learn that combinations of words, links, sender patterns, and message features are associated with spam. When a new email arrives, the trained model estimates which category is more likely. It can still make mistakes: a legitimate message may contain suspicious wording, or a new spam message may use unfamiliar patterns.
@@ -60,6 +67,14 @@ Run a no-code “human classifier” activity. Give learners 12 sample messages 
   4. What role does feedback or reward play in reinforcement learning?
   5. Why test a model on examples not used for training?
   6. What is overfitting?
+
+#### Answers (try first, then check)
+1. A dataset is the collection of examples; a model is the learned structure that turns inputs into outputs (4.2).
+2. An input characteristic used by the model, e.g. the number of links in an email (4.2).
+3. Supervised learning uses labelled examples with correct answers; unsupervised learning finds structure in data without labels (4.4–4.5).
+4. Rewards and penalties tell the agent which actions were good, so it learns a strategy that earns the most reward over time (4.6).
+5. Testing on unseen examples shows whether the model generalizes or has only memorized the training data (4.3, 4.7).
+6. The model performs well on training data but poorly on new data because it learned details that do not generalize (4.7).
 
 ### Common Misconceptions to Avoid
   Machine Learning means a computer learns exactly as a human does.

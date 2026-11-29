@@ -13,7 +13,7 @@
 AI can be classified in more than one way. A capability-based classification asks how broadly a system can perform tasks. A technique-based classification asks how a system is built, for example through rule-based methods, Machine Learning, neural networks, or generative models. These classification schemes answer different questions and should not be mixed.
 
 #### 3.2 Narrow AI (task-specific or Weak AI)
-Narrow AI refers to systems designed for a particular task or a limited range of tasks. Examples include image classifiers, translation systems, chess programs, spam filters, and recommendation systems. A system may perform extremely well in its defined task without having general human-like abilities across unrelated areas. Most deployed AI applications today are best understood as narrow or task-bounded systems.
+Narrow AI refers to systems designed for a particular task or a limited range of tasks. Examples include image classifiers, translation systems, chess programs, spam filters, and recommendation systems. A system may perform extremely well in its defined task without having general human-like abilities across unrelated areas. All AI systems in real-world use today are Narrow AI; AGI has not been achieved.
 
 #### 3.3 Artificial General Intelligence (AGI)
 AGI is a proposed concept for an AI system with broad, flexible abilities across many different intellectual tasks, rather than one narrow task. There is no universally agreed test that settles whether AGI has been achieved. Researchers and organizations may use different definitions and evaluations. Claims about AGI should be assessed by asking what capabilities are demonstrated, how reliably they work, and under what conditions.
@@ -46,6 +46,13 @@ Present case cards: a chess engine, a face-recognition system, a general-purpose
   4. Why does fluent conversation not prove human-like understanding?
   5. What evidence would you want before accepting a claim that a system has general capabilities?
 
+#### Answers (try first, then check)
+1. AI designed for one task or a limited range of tasks, such as spam filtering or chess (3.2).
+2. Narrow AI works in a bounded domain; AGI is a proposed system with broad, flexible abilities across many different tasks (3.3).
+3. AGI would roughly match human flexibility; ASI is a hypothetical system that would greatly exceed human abilities in most domains (3.4).
+4. Fluent text can come from learned patterns; it does not show consciousness, feelings or understanding (3.5).
+5. Use the five checks in 3.6: what exact task, under what conditions, how reliably, whether skills transfer to new tasks, and what autonomy and human oversight it has.
+
 ### Common Misconceptions to Avoid
 -	AGI and ASI are established categories of products already available to everyone.
 -	A system superhuman at one game must be generally intelligent.
@@ -54,6 +61,6 @@ Present case cards: a chess engine, a face-recognition system, a general-purpose
 
 ### Key Takeaways
 - Capability labels describe the breadth of tasks a system can perform.
-- Most deployed AI systems are task-specific or bounded in scope.
+- All AI systems in real-world use today are task-specific (Narrow AI).
 - AGI remains debated and ASI is hypothetical.
 - Evaluate specific evidence and avoid treating marketing claims as scientific proof.

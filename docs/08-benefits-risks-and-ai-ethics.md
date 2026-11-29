@@ -33,7 +33,7 @@ People should receive information appropriate to the context about when AI is be
 #### 8.7 Accountability and human oversight
 Organizations and people remain responsible for how AI systems are selected, deployed, monitored, and used. Human oversight should be meaningful: the reviewer needs enough information, authority, time, and expertise to question or override a system. Merely placing a person in the workflow does not guarantee responsible oversight.
 
-#### 8.8 A practical ethical review checklist
+#### 8.8 The Ethical Review Checklist (7 questions)
 -	Purpose: is the system being used for a legitimate and clearly defined purpose?
 -	People: who may benefit, and who may be harmed or excluded?
 -	Data: is the data relevant, appropriate, secure, and representative?
@@ -42,14 +42,23 @@ Organizations and people remain responsible for how AI systems are selected, dep
 -	Human control: can a qualified person review, challenge, or correct important outcomes?
 -	Accountability: who is responsible when the system causes harm or makes an error?
 
-#### 8.9 Responsible use by students
+#### 8.9 Rules and governance: regulating by risk
+Governments are creating rules for AI. The EU AI Act (Regulation (EU) 2024/1689) sorts AI uses by how much harm they could cause:
+- **Unacceptable risk – banned:** for example, social scoring of citizens.
+- **High risk – strict duties:** for example, AI used in hiring, exams or medical devices must be tested, documented and overseen by people.
+- **Limited risk – transparency:** for example, chatbots must tell users that they are AI.
+- **Minimal risk – no extra duties:** for example, spam filters and video games.
+
+The key idea: the more harm a system could do, the stricter the rules.
+
+#### 8.10 Responsible use by students
 Students should follow course and school policies, disclose AI assistance when required, verify factual content, avoid submitting generated work as their own when prohibited, and protect personal or confidential information. AI can support learning when used to explain, quiz, brainstorm, or provide feedback, but it should not replace the learner's own understanding.
 
 ### Worked Example
 A school considers using an AI tool to flag students who may be at risk of failing. Ask what data the tool uses, whether it reflects unequal access to resources, how accurate predictions are for different groups, who can see the results, whether students can correct errors, and whether a teacher reviews the information before action is taken. The purpose may be supportive, but safeguards are still required.
 
 ### Try it: learning activity
-Run an ethical decision workshop. Each group receives one scenario: AI-assisted student assessment, automated hiring screening, facial recognition at an event, or a chatbot giving health information. Groups use the seven-step checklist. They identify at least one affected group, one potential harm, one safeguard, and one decision that should remain accountable to a human or organization.
+Run an ethical decision workshop. Each group receives one scenario: AI-assisted student assessment, automated hiring screening, facial recognition at an event, or a chatbot giving health information. Groups use the seven-question Ethical Review Checklist (8.8). They identify at least one affected group, one potential harm, one safeguard, and one decision that should remain accountable to a human or organization.
 
 ### Check your Understanding
   1. Name three possible benefits and three risks of AI.
@@ -58,6 +67,14 @@ Run an ethical decision workshop. Each group receives one scenario: AI-assisted 
   4. Why is human oversight not meaningful if the reviewer cannot challenge the model?
   5. What is the difference between transparency and accountability?
   6. Apply two items from the ethical review checklist to a school scenario.
+
+#### Answers (try first, then check)
+1. Benefits: efficiency, scale, accessibility (also support, creativity). Risks: bias, privacy loss, misinformation (also errors, misuse, lack of accountability) (8.1–8.2).
+2. If a group is under-represented or past decisions were unfair, the model learns and repeats those patterns (8.3).
+3. Do not enter personal or confidential data into public tools; share only what is needed (8.4).
+4. Without information, time, expertise and authority to override, the reviewer only rubber-stamps the output (8.7).
+5. Transparency means people know when and how AI is used; accountability means a named person or organization is responsible for the outcomes (8.6–8.7).
+6. Example for an AI that flags students at risk: Data – does it reflect unequal access to resources? Human control – does a teacher review every flag before action? (8.8)
 
 ### Common Misconceptions to Avoid
 -	AI is automatically fair because it uses mathematics.

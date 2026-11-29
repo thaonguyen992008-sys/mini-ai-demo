@@ -8,7 +8,18 @@
 - Evaluate benefits, limitations, and safeguards in context.
 
 #### 7.1 A framework for understanding an AI application
-For each application, ask: What problem is being addressed? What data is used? What AI capability is involved? What output does the system provide? Who acts on that output? What could go wrong? How is performance checked? This prevents “AI is used here” from becoming an incomplete explanation.
+Analyse any AI application with the **six-field Application Canvas** (the same canvas is used in Study Guide 7.1 and on the slides):
+
+| Field | Question to ask |
+|---|---|
+| 1. Problem | What need does the system solve? |
+| 2. Data | What data does it learn from or use? |
+| 3. AI capability | Does it perceive, predict, recommend or generate? |
+| 4. Output | What does the user receive? |
+| 5. Expected benefit | Who gains, and how? |
+| 6. Risk / safeguard | What could go wrong, and how is the risk reduced? |
+
+This prevents “AI is used here” from becoming an incomplete explanation.
 
 #### 7.2 Education
 AI tools can support practice-question generation, language assistance, feedback, accessibility, and personalized learning recommendations. They may help teachers prepare materials or identify topics where learners need support. Risks include inaccurate explanations, overdependence, privacy concerns, unequal access, and academic-integrity problems. Teachers and learners should check outputs and follow school policies.
@@ -19,8 +30,10 @@ AI can assist with medical-image analysis, organizing information, research, and
 
 ![IMG_1666.jpeg](../images/IMG_1666.jpeg)
 
-#### 7.4 Transportation
+#### 7.4 Transportation and manufacturing
 AI-enabled systems can support route recommendations, traffic forecasting, driver assistance, fleet planning, and research into autonomous vehicles. Applications depend on sensor data, maps, traffic conditions, and system design. Errors can have physical consequences, so reliability, testing, safety engineering, and human responsibility are essential.
+
+In manufacturing, camera-based models can inspect products for defects (quality checks), and sensor data can warn engineers before a machine breaks down (predictive maintenance).
 ![Image_20261104205830_958_57.jpg](../images/Image_20261104205830_958_57.jpg)
 
 #### 7.5 Business and finance
@@ -41,6 +54,14 @@ Recommendation systems can rank music, films, videos, products, or news based on
 An AI application includes more than a model. It also includes people, data collection, user interfaces, organizational rules, infrastructure, monitoring, and decision processes. A technically accurate model can still cause harm if used for the wrong purpose or if people misunderstand its limitations.
 ![IMG_1664.png](../images/IMG_1664.png)
 
+### Case Study: AI helps read chest X-rays
+- **Problem:** urgent chest X-rays can wait in a long queue before a radiologist reads them.
+- **What the AI does:** a deep learning model flags images that look likely to be urgent and moves them up the queue.
+- **What the doctor does:** a radiologist still reads every image and makes the diagnosis.
+- **Safeguards:** testing on the hospital's own images, regular performance checks, and a human in charge of every decision.
+
+Good AI here changes the *order* of work; a qualified person still makes the decision (see also slide 28).
+
 ### Worked Example
 A route-planning service estimates travel time and suggests a route. It may use road-network data, current or historical traffic information, location inputs, and prediction algorithms. The output is a recommendation, not a guarantee. Road closures, accidents, weather, or inaccurate location data may change the best route. The user remains responsible for following road rules and driving safely.
 
@@ -53,6 +74,13 @@ Industry case-study challenge: groups choose education, healthcare, transport, b
   3. Why must healthcare AI be evaluated and monitored carefully?
   4. Why is an AI model only one part of a larger sociotechnical system?
   5. Give one benefit and one risk of recommendation systems.
+
+#### Answers (try first, then check)
+1. For example: healthcare – medical-image analysis; transport – traffic forecasting; business – fraud detection; agriculture – crop-disease detection; education – practice questions (7.2–7.7).
+2. Road maps, current and historical traffic, location data and prediction algorithms (Worked Example).
+3. Errors can harm patients, so tools need validation, privacy protection, monitoring and clinical oversight (7.3, Case Study).
+4. Results also depend on people, data, interfaces, rules and decisions around the model (7.8).
+5. Benefit: easier discovery of films, music or products. Risk: users see a narrower range and engagement can be put before quality (7.7).
 
 ### Common Misconceptions to Avoid
 -	Every application marketed as AI uses the same technology.

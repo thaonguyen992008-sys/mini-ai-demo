@@ -61,6 +61,13 @@ Learners classify each and explain what evidence would help them decide.
   4. Can a robot exist without AI? Explain.
   5. Why should a healthcare AI system be evaluated differently from a film recommender?
 
+#### Answers (try first, then check)
+1. AI is a broad field that builds computer systems able to do tasks that normally need human abilities, such as perception, language, prediction, recommendation and decision support (1.1).
+2. Any two of: spam filtering, face unlock, machine translation, speech recognition, movie recommendations, traffic prediction (1.2).
+3. The timer follows one fixed rule written by a person; the recommender learns patterns from viewing data and changes its suggestions (1.4, Worked Example).
+4. Yes. Many robots repeat pre-programmed movements without learning; robotics means sensing and acting in the physical world, which does not require AI (1.3).
+5. Errors in healthcare can harm patients, so it needs stricter testing, monitoring and professional oversight than a film recommender, where an error only means a poor suggestion (1.6).
+
 ### Common Misconceptions to Avoid
 -	AI always means a human-like robot.
 -	Every automated device or digital feature uses AI.

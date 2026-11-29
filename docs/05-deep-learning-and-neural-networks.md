@@ -55,6 +55,14 @@ Show a simple network diagram with an input layer, two hidden layers, and an out
   5. What happens during training when a prediction differs from the target?
   6. Name one strength and one limitation of Deep Learning.
 
+#### Answers (try first, then check)
+1. Deep Learning is a specialized part of Machine Learning that uses neural networks with many layers (5.1).
+2. It receives the data given to the model, such as numbers representing image pixels (5.3).
+3. They transform the information step by step and learn patterns between the input and the output (5.3).
+4. They are mathematical models with weights and activation functions, not copies of biological brains, and they do not automatically understand anything (5.2).
+5. The loss measures the error; backpropagation calculates how each weight contributed, and gradient descent adjusts the weights to reduce the error (5.4).
+6. Strength: learns complex patterns in images, sound and text. Limitation: needs much data and computing power and is hard to explain (5.7).
+
 ### Common Misconceptions to Avoid
 -	Deep Learning is separate from Machine Learning.
 -	An artificial neural network is an exact model of the human brain.

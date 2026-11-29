@@ -5,7 +5,7 @@
 -	Define Generative AI and identify several output types.
 -	Explain what a Large Language Model is at a high level.
 -	Describe tokens and next-token prediction in beginner-friendly language.
--	Construct a useful prompt using task, context, constraints, and format.
+-	Construct a useful prompt using the six components: task, context, audience, constraints, output format, and verification.
 -	Recognize hallucinations and verify important claims.
 
 #### 6.1 What is Generative AI?
@@ -44,15 +44,23 @@ Do not enter passwords, private records, confidential business information, or s
 Compare two prompts. A: “Explain AI.” B: “Explain the difference between AI, Machine Learning, and Deep Learning to a first-year university student with no coding experience. Use a short comparison table, one everyday example for each term, and a final three-question quiz. If a point is uncertain, say so.” Prompt B specifies task, audience, scope, structure, and quality expectations. It may produce a more useful answer, but factual claims still need checking.
 
 ### Try it: learning activity
-Prompt-improvement and fact-check activity: learners begin with a vague prompt, revise it by adding audience, context, task, constraints, and format, then compare outputs. Each learner selects one factual claim and verifies it using an independent reliable source. Mark which parts are useful, uncertain, unsupported, or wrong.
+Prompt-improvement and fact-check activity: learners begin with a vague prompt, revise it by adding all six components (task, context, audience, constraints, output format, and verification), then compare outputs. Each learner selects one factual claim and verifies it using an independent reliable source. Mark which parts are useful, uncertain, unsupported, or wrong.
 
 ### Check your Understanding
   1. What is Generative AI?
   2. What is an LLM, and what kind of content is it mainly designed to process and generate?
   3. What is a token?
   4. Why can next-token prediction produce fluent text that is factually wrong?
-  5. List four components of a clear prompt.
+  5. List the six components of a clear prompt.
   6. What should a learner do before relying on an AI-generated reference or factual claim?
+
+#### Answers (try first, then check)
+1. AI that creates new content such as text, images, audio, video or code in response to a prompt (6.1).
+2. A model trained on large amounts of text; it mainly processes and generates language (6.2).
+3. A unit of text (a word, part of a word or punctuation) that the model turns into a number (6.2).
+4. The model chooses likely next tokens; it does not check facts against a trusted source, so fluent text can be false (6.4, 6.7).
+5. Task, context, audience, constraints, output format and verification (6.6).
+6. Check it against an independent, reliable source and open any references it gives (6.7–6.8).
 
 ### Common Misconceptions to Avoid
 -	Generative AI and LLM mean exactly the same thing.

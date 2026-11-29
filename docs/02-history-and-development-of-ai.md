@@ -30,7 +30,7 @@ The 1956 Dartmouth Summer Research Project is widely regarded as a foundational 
 Early AI research often represented knowledge through symbols, logical statements, and hand-written rules. Such systems could solve structured problems, prove certain theorems, or perform tasks in limited environments. They worked best when the problem and its rules could be described clearly, but struggled with ambiguity, incomplete information, and real-world complexity.
 
 #### 2.5 AI winters
-An AI winter is a period when enthusiasm, investment, or research funding declines after expectations exceed what available methods and computers can deliver. AI experienced periods of reduced confidence and support. These setbacks did not mean all AI research stopped; rather, they showed that ambitious claims and practical capabilities were not always aligned.
+An AI winter is a period when enthusiasm, investment, or research funding declines after expectations exceed what available methods and computers can deliver. AI experienced two major winters: about 1974–1980, when early programs worked only on toy problems and funding was cut, and about 1987–1993, when expensive, brittle expert systems lost their market. These setbacks did not mean all AI research stopped; rather, they showed that ambitious claims and practical capabilities were not always aligned.
 
 #### 2.6 Growth of Machine Learning
 Researchers increasingly developed methods that learned statistical patterns from examples instead of relying only on hand-written rules. Improvements in algorithms, data collection, storage, and computing helped Machine Learning become central to practical AI applications.
@@ -50,11 +50,15 @@ A selective timeline:
   
   1956 — Dartmouth workshop helps establish AI as a research field; 
   
-  Later decades — symbolic systems and expert systems develop alongside periods of reduced expectations; 
+  1966 — ELIZA, an early chatbot, imitates conversation with simple pattern-matching; 
   
-  Subsequent decades — statistical Machine Learning becomes increasingly influential; 
+  1974–1980 and 1987–1993 — the two AI winters; 1980s — expert systems become a commercial boom; 
   
-  2010s — Deep Learning drives advances in perception and language; 2020s — Generative AI tools become widely visible. 
+  1997 — IBM's Deep Blue defeats chess champion Garry Kasparov; statistical Machine Learning becomes increasingly influential; 
+  
+  2012 — AlexNet starts the Deep Learning boom; 2016 — AlphaGo beats Go champion Lee Sedol; 2017 — the Transformer architecture is published; 
+  
+  2022 — ChatGPT makes Generative AI widely visible. 
 
 This is a teaching timeline, not a complete history.
 
@@ -67,6 +71,13 @@ Give groups shuffled milestone cards. Learners place them in chronological order
   3. What does AI winter mean?
   4. Name two factors that helped modern Deep Learning develop.
   5. Why is it inaccurate to say that AI began with public chatbots in the 2020s?
+
+#### Answers (try first, then check)
+1. Whether a machine's conversational answers could be mistaken for a human's (the imitation game), instead of debating whether machines can "think" (2.2).
+2. It is widely seen as the founding event of AI as a research field, and the name "artificial intelligence" comes from its proposal (2.3).
+3. A period when funding and enthusiasm for AI fall because results did not match expectations (about 1974–1980 and 1987–1993) (2.5).
+4. Any two of: large datasets, more computing power (GPUs), better algorithms and training methods (2.7).
+5. AI research started in the 1950s; chatbots of the 2020s build on decades of earlier work such as symbolic AI, machine learning and deep learning (2.8).
 
 ### Common Misconceptions to Avoid
 - The Turing Test proves consciousness or human-like understanding.

@@ -59,6 +59,14 @@ Run a “Future forecast with evidence” activity. Learners choose education, h
   5. What skills may help people work responsibly with AI tools?
   6. Why should predictions about AGI or future superintelligence be presented cautiously?
 
+#### Answers (try first, then check)
+1. Any three of: multimodal systems, AI agents and tool use, smaller efficient models, AI in science, robotics and embodied AI, evaluation and governance (9.1).
+2. AI usually changes parts of jobs (tasks), and effects differ by occupation, so a blanket claim is not supported by evidence (9.3).
+3. An observed trend is backed by measured data over time; a hypothetical scenario is a possible future with little direct evidence (9.7).
+4. Benefit: individual practice and feedback. Risk: incorrect or unoriginal work and privacy concerns (9.2).
+5. Problem framing, data literacy, critical evaluation, communication and domain expertise (9.3).
+6. Definitions, timelines and feasibility are uncertain, so speculation should not be presented as fact (9.5).
+
 ### Common Misconceptions to Avoid
 - Every forecast about AI is a fact.
 - AI development is determined by technology alone, regardless of policy or society.
