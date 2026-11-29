@@ -2,7 +2,7 @@
 
 <p align="center"><em>From basic concepts to future applications</em><br><b>Team 旺仔牛奶 (Wangzai Niunai)</b></p>
 
-<p align="center"><img src="images/study-guide/p01-cover-ai-ml-dl.png" alt="AI, Machine Learning and Deep Learning as nested circles" width="300"></p>
+<p align="center"><img src="images/p01-cover-ai-ml-dl.png" alt="AI, Machine Learning and Deep Learning as nested circles" width="300"></p>
 
 <p align="center"><em>Cover figure – AI, Machine Learning and Deep Learning: the three ideas this guide is built around.</em></p>
 
@@ -14,7 +14,7 @@
 | **Inside** | 9 topics · diagrams and illustrations · "In plain words" boxes · worked examples and case studies · self-checks after every topic · glossary · practice exam with answers · study checklist |
 | **Companion resources** | [Test Bank](Test-Bank.md) · [Topic notes (docs/)](docs/) · Slides: `旺仔牛奶_Stage3_FinalPPT.pptx` · Video tutorial |
 | **Prepared by** | Team 旺仔牛奶 |
-| **Version** | Stage 3 final – this Markdown file is the source of `pdf/AI-Overview-Study-Guide.pdf` |
+| **Version** | Stage 3 final – this Markdown file is the source of `AI-Overview-Final-Markdown-Content.pdf` |
 
 > **Note on section numbers.** Section numbers in this guide (for example **4.7**) are the ones cited in the Test Bank answer key.
 
@@ -151,7 +151,7 @@ Section numbers (for example **4.7**) are used throughout the Test Bank answer k
 
 The nine topics are arranged in three stages. **Foundations** explain what AI is and where it came from; **How AI learns** opens the "black box"; **AI in society** looks at uses, risks and the future. Each topic builds on the ones before it.
 
-![Figure](images/study-guide/p05-01.png)
+![Figure](images/p05-01.png)
 
 *Figure 0.1 – The nine topics of the AI Overview module, in study order.*
 
@@ -205,13 +205,13 @@ These three terms overlap but are not the same:
 - **Data-driven AI** learns patterns from examples, so it can handle new cases that nobody wrote a rule for (for example, a new spam email it has never seen).
 - **Robotics** is about machines that sense and act in the physical world. A factory arm repeating one movement is a robot without AI; a warehouse robot that recognizes parcels with a camera uses AI.
 
-![Figure](images/study-guide/p07-02.png)
+![Figure](images/p07-02.png)
 
-![Figure](images/study-guide/p07-03.png)
+![Figure](images/p07-03.png)
 
 *Left: factory robot arms repeat pre-programmed movements – robotics without AI. Right: a warehouse robot that uses a camera to recognize boxes – robotics that may use AI.*
 
-![Figure](images/study-guide/p07-04.png)
+![Figure](images/p07-04.png)
 
 *Figure 1.1 – In traditional programming people write the rules; in machine learning the computer derives the rules (the model) from examples and answers.*
 
@@ -223,13 +223,13 @@ These three terms overlap but are not the same:
 | Typical failure | Breaks when a case falls outside the rules | Makes confident mistakes on unfamiliar data |
 | Examples | Alarm clock, calculator, kitchen timer | Spam filter, face unlock, recommendations |
 
-![Figure](images/study-guide/p08-05.png)
+![Figure](images/p08-05.png)
 
 *AI development (learning from data) compared with traditional software development (writing instructions).*
 
 ### 1.4 Main Subfields of AI
 
-![Figure](images/study-guide/p08-06.png)
+![Figure](images/p08-06.png)
 
 *Figure 1.2 – Major subfields of AI. Real systems usually combine several of them.*
 
@@ -242,7 +242,7 @@ These three terms overlap but are not the same:
 
 ### 1.5 The Life Cycle of an AI System
 
-![Figure](images/study-guide/p09-07.png)
+![Figure](images/p09-07.png)
 
 *Figure 1.3 – An AI system is never "finished": it is monitored and updated after deployment.*
 
@@ -286,7 +286,7 @@ An AI system cannot be judged in isolation. Evaluate it against its **purpose**,
 
 **Overview.** AI did not appear suddenly with chatbots. It has a 70-year history of big ideas, bold promises, disappointments and breakthroughs. Knowing this history helps you judge today's claims more calmly.
 
-![Figure](images/study-guide/p11-08.png)
+![Figure](images/p11-08.png)
 
 *Figure 2.1 – Key milestones in AI history. Shaded bands show the two "AI winters".*
 
@@ -300,7 +300,7 @@ An AI system cannot be judged in isolation. Evaluate it against its **purpose**,
 
 In his 1950 paper *Computing Machinery and Intelligence*, **Alan Turing** replaced the vague question "Can machines think?" with a practical test, the **Imitation Game**, now called the **Turing Test**: a human judge chats in text with a hidden machine and a hidden person. If the judge cannot reliably tell which is which, the machine has shown human-like conversational behaviour.
 
-![Figure](images/study-guide/p12-09.png)
+![Figure](images/p12-09.png)
 
 *Alan Turing and the question that opened his 1950 paper: “Can machines think?”*
 
@@ -312,7 +312,7 @@ In his 1950 paper *Computing Machinery and Intelligence*, **Alan Turing** replac
 
 The term "artificial intelligence" was introduced in a 1955 proposal by **John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon** for a summer research project at Dartmouth College in 1956. The workshop is regarded as the birth of AI as an academic field. Its organizers were very optimistic: they expected major progress within a single summer.
 
-![Figure](images/study-guide/p12-10.png)
+![Figure](images/p12-10.png)
 
 *Researchers associated with the 1956 Dartmouth Summer Research Project, including John McCarthy, Marvin Minsky and Claude Shannon.*
 
@@ -403,11 +403,11 @@ Some textbooks also use a **functionality-based** classification:
 
 **ASI** is a hypothetical AI that would exceed the best human abilities in virtually every field. It is discussed mainly in long-term safety and policy debates: if such systems were ever possible, how could humans keep them aligned with human values?
 
-![Figure](images/study-guide/p16-11.png)
+![Figure](images/p16-11.png)
 
 *The three stages of AI capability: narrow, general and super.*
 
-![Figure](images/study-guide/p16-12.png)
+![Figure](images/p16-12.png)
 
 *Figure 3.1 – Capability levels. Only Narrow AI exists today; AGI is theoretical and ASI hypothetical.*
 
@@ -462,11 +462,11 @@ A **dataset** is a collection of examples. Each example is described by **featur
 
 ### 4.3 The Machine Learning Workflow
 
-![Figure](images/study-guide/p19-13.png)
+![Figure](images/p19-13.png)
 
 *Overview of a machine learning pipeline: data → training → model → predictions, with feedback.*
 
-![Figure](images/study-guide/p19-14.png)
+![Figure](images/p19-14.png)
 
 *Figure 4.1 – A typical ML workflow. Data is split so that the model is tested on examples it has never seen.*
 
@@ -490,7 +490,7 @@ The model receives **unlabeled** data and discovers structure by itself. Typical
 
 An **agent** learns by **trial and error**: it takes an **action** in an **environment**, receives a **reward** or penalty, and gradually learns a strategy (a *policy*) that earns the most reward over time. It is used in game-playing AI (such as AlphaGo), robot control and some recommendation systems.
 
-![Figure](images/study-guide/p20-15.png)
+![Figure](images/p20-15.png)
 
 *Figure 4.2 – The three main types of machine learning.*
 
@@ -503,7 +503,7 @@ An **agent** learns by **trial and error**: it takes an **action** in an **envir
 
 ### 4.7 Overfitting, Underfitting and Generalization
 
-![Figure](images/study-guide/p20-16.png)
+![Figure](images/p20-16.png)
 
 *Figure 4.3 – The same data fitted by a model that is too simple, about right, and too complex.*
 
@@ -519,7 +519,7 @@ A **confusion matrix** counts the four possible outcomes of a yes/no prediction.
 - **Precision** = TP ÷ (TP + FP): of the items the model flagged, how many were really positive?
 - **Recall** = TP ÷ (TP + FN): of the real positives, how many did the model find?
 
-![Figure](images/study-guide/p21-17.png)
+![Figure](images/p21-17.png)
 
 *Figure 4.4 – Confusion matrix for a spam filter tested on 100 emails, with the three metrics.*
 
@@ -570,7 +570,7 @@ A **confusion matrix** counts the four possible outcomes of a yes/no prediction.
 
 ### 5.2 The Artificial Neuron
 
-![Figure](images/study-guide/p22-18.png)
+![Figure](images/p22-18.png)
 
 *Figure 5.1 – An artificial neuron multiplies each input by a weight, adds a bias, then applies an activation function.*
 
@@ -580,7 +580,7 @@ Neural networks are **loosely inspired** by the brain's neurons and connections,
 
 ### 5.3 Layers and Activation Functions
 
-![Figure](images/study-guide/p23-19.png)
+![Figure](images/p23-19.png)
 
 *Figure 5.2 – A small neural network. Each line is a connection with its own weight.*
 
@@ -590,13 +590,13 @@ Neural networks are **loosely inspired** by the brain's neurons and connections,
 
 An **activation function** adds **non-linearity**, which lets networks represent complex, curved relationships instead of only straight lines. Without it, stacking many layers would be no more powerful than one layer.
 
-![Figure](images/study-guide/p23-20.png)
+![Figure](images/p23-20.png)
 
 *Figure 5.3 – Two common activation functions: sigmoid and ReLU (rectified linear unit).*
 
 ### 5.4 How Neural Networks Learn
 
-![Figure](images/study-guide/p23-21.png)
+![Figure](images/p23-21.png)
 
 *Figure 5.4 – Left: one training step. Right: loss falls during training; when test loss rises again, the network has begun to overfit.*
 
@@ -610,7 +610,7 @@ An **activation function** adds **non-linearity**, which lets networks represent
 
 ### 5.5 Learning Features Layer by Layer
 
-![Figure](images/study-guide/p24-22.png)
+![Figure](images/p24-22.png)
 
 *Figure 5.5 – In an image network, early layers detect simple features and deeper layers combine them into whole objects.*
 
@@ -666,7 +666,7 @@ In image recognition, early hidden layers respond to edges, lines and colour con
 | Video | Short clips from text or images | Storyboards, animation drafts |
 | Code | Program code and explanations | Programming assistants, debugging help |
 
-![Figure](images/study-guide/p26-23.png)
+![Figure](images/p26-23.png)
 
 *What Generative AI can create: text, images, audio, video and code.*
 
@@ -674,13 +674,13 @@ In image recognition, early hidden layers respond to edges, lines and colour con
 
 A **Large Language Model (LLM)** does not read whole words. Text is first split into **tokens** – words, parts of words or punctuation – and each token is converted into a number the model can compute with. The number of tokens a model can consider at once is its **context window**.
 
-![Figure](images/study-guide/p27-24.png)
+![Figure](images/p27-24.png)
 
 *Figure 6.1 – Tokenization: text is split into tokens, and each token becomes a numeric ID.*
 
 ### 6.3 How LLMs Are Built
 
-![Figure](images/study-guide/p27-25.png)
+![Figure](images/p27-25.png)
 
 *Figure 6.2 – The main stages in building a modern chat assistant.*
 
@@ -691,7 +691,7 @@ A **Large Language Model (LLM)** does not read whole words. Text is first split 
 
 ### 6.4 Next-Token Prediction – and Why Fluent Is Not the Same as True
 
-![Figure](images/study-guide/p27-26.png)
+![Figure](images/p27-26.png)
 
 *Figure 6.3 – At each step the model estimates a probability for every possible next token, picks one, appends it and repeats.*
 
@@ -712,7 +712,7 @@ An LLM generates a reply **one token at a time**: it estimates how likely each p
 
 A **prompt** is the instruction you give a generative AI. Clear prompts give much better results. A strong prompt usually contains six components:
 
-![Figure](images/study-guide/p28-27.png)
+![Figure](images/p28-27.png)
 
 *Figure 6.4 – The six components of a clear prompt: Task, Context, Audience, Constraints, Output format, Verification.*
 
@@ -795,7 +795,7 @@ A **hallucination** is content that sounds fluent and confident but is false or 
 - **Drug and protein research:** DeepMind's AlphaFold predicts 3-D protein structures; its developers shared the 2024 Nobel Prize in Chemistry.
 - **Watch:** errors carry high stakes, bias across patient groups, privacy of health data, need for clinical oversight.
 
-![Figure](images/study-guide/p31-28.png)
+![Figure](images/p31-28.png)
 
 *Use cases of AI in healthcare: early detection, personalized treatment, drug discovery, administration and virtual assistants.*
 >
@@ -815,7 +815,7 @@ A **hallucination** is content that sounds fluent and confident but is false or 
 - **Smart factories:** computer vision inspects product quality; predictive maintenance warns before machines break.
 - **Watch:** physical safety, liability after accidents, effects on jobs.
 
-![Figure](images/study-guide/p32-29.png)
+![Figure](images/p32-29.png)
 
 *Smart-city transport: connected traffic lights, cameras and vehicles provide the data for traffic prediction.*
 
@@ -855,11 +855,11 @@ A **hallucination** is content that sounds fluent and confident but is false or 
 
 An AI model never works alone. It sits inside a **sociotechnical system**: the data it learns from, the people who use it and are affected by it, the workflows that turn its outputs into actions, the interface, and the rules and laws around it. Many AI failures come from this surrounding system – for example, staff who trust outputs without checking, or data collected in one place being used somewhere very different.
 
-![Figure](images/study-guide/p33-30.png)
+![Figure](images/p33-30.png)
 
 *The technical core (data → model → decision) sits inside layers of human use and governance.*
 
-![Figure](images/study-guide/p33-31.png)
+![Figure](images/p33-31.png)
 
 *Figure 7.1 – The model is only one part of a working AI system.*
 
@@ -909,7 +909,7 @@ An AI model never works alone. It sits inside a **sociotechnical system**: the d
 
 **Algorithmic bias** is systematic, unfair difference in an AI system's outputs for different groups of people. It usually comes from data and design choices, not from the computer "having opinions".
 
-![Figure](images/study-guide/p35-32.png)
+![Figure](images/p35-32.png)
 
 *Figure 8.1 – How bias enters an AI system – and how biased decisions can feed back into future data.*
 
@@ -936,7 +936,7 @@ An AI model never works alone. It sits inside a **sociotechnical system**: the d
 
 ### 8.7 Meaningful Human Oversight
 
-![Figure](images/study-guide/p36-33.png)
+![Figure](images/p36-33.png)
 
 *Figure 8.2 – Three levels of human involvement. Higher-stakes decisions need humans closer to the loop.*
 
@@ -969,7 +969,7 @@ Seven questions turn the ideas of this topic into a practical review:
 
 Governments and international bodies are creating rules for AI. The **EU AI Act** (which entered into force in August 2024) takes a **risk-based approach**: the higher the risk to people's safety and rights, the stricter the requirements. Other important frameworks include the **UNESCO Recommendation on the Ethics of AI** (2021) and the US **NIST AI Risk Management Framework** (2023).
 
-![Figure](images/study-guide/p37-34.png)
+![Figure](images/p37-34.png)
 
 *Figure 8.3 – The four risk levels used in the EU AI Act, with examples.*
 
@@ -1011,7 +1011,7 @@ An **AI agent** receives a goal ("book a study room for Friday and invite my gro
 
 ### 9.3 AI and the Future of Work
 
-![Figure](images/study-guide/p38-35.png)
+![Figure](images/p38-35.png)
 
 *Figure 9.1 – AI tends to change tasks within jobs: some are automated, many are augmented, and some remain human-led.*
 
@@ -1037,7 +1037,7 @@ Some researchers and company leaders believe AGI could arrive within years; othe
 
 ### 9.7 A Framework for Evaluating Predictions
 
-![Figure](images/study-guide/p39-36.png)
+![Figure](images/p39-36.png)
 
 *Figure 9.2 – Statements about AI range from testable facts to speculation.*
 

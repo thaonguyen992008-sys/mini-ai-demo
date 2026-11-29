@@ -10,7 +10,7 @@
 | **Question types** | True/False (30) · Multiple choice (40) · Matching (14) · Figure-based (6) · Open-ended (10) |
 | **Structure** | Part 1: Questions & exercises, ordered Easy → Medium → Hard in every section · Part 2: Answer key, explanations and marking guide |
 | **Total marks** | 150 |
-| **Version** | Stage 3 final – this Markdown file is the source of `pdf/AI-Overview-Test-Bank.pdf` |
+| **Version** | Stage 3 final – this Markdown file is the source of `AI-Overview-Final-Markdown-Content.pdf` |
 
 ---
 
@@ -469,13 +469,13 @@ The blueprint shows how the questions are spread across all nine topics and thre
 
 **Question 1. Neural network structure [T5]** (a) Name the layers marked **A**, **B** and **C**. (b) State what each one does. (c) Is this network "deep"? Explain briefly.
 
-![Figure](images/test-bank/p10-01.png)
+![Figure](images/p10-01.png)
 
 *Figure Q1 – A neural network with three labeled parts.*
 
 **Question 2. Next-token prediction [T6]** (a) Which token is the model most likely to output next? (b) Describe how the model continues to build a full answer. (c) Explain why a model working this way can still produce a false statement.
 
-![Figure](images/test-bank/p10-02.png)
+![Figure](images/p10-02.png)
 
 *Figure Q2 – Probabilities an LLM assigns to possible next tokens.*
 
@@ -483,19 +483,19 @@ The blueprint shows how the questions are spread across all nine topics and thre
 
 **Question 3. Evaluating a classifier [T4]** Using the confusion matrix, calculate (a) accuracy, (b) precision and (c) recall. Which metric best reveals how much spam the filter *misses*?
 
-![Figure](images/test-bank/p10-03.png)
+![Figure](images/p10-03.png)
 
 *Figure Q3 – Confusion matrix for a spam filter tested on 100 emails.*
 
 **Question 4. Choosing a learning type [T4]** (a) Which dataset can be used for supervised learning, and why? (b) What could unsupervised learning discover in Dataset Y, and how many groups would you expect? (c) Give one real-world example of each.
 
-![Figure](images/test-bank/p11-04.png)
+![Figure](images/p11-04.png)
 
 *Figure Q4 – Two datasets plotted on two features.*
 
 **Question 5. Reading a training curve [T4]** (a) At about which epoch should training be stopped? (b) What is happening to the model after that point, and how can you tell from the two curves? (c) Suggest two ways to reduce the problem.
 
-![Figure](images/test-bank/p11-05.png)
+![Figure](images/p11-05.png)
 
 *Figure Q5 – Training and test loss during training.*
 

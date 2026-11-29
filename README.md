@@ -80,7 +80,7 @@ The module combines different learning methods to make AI concepts easier to und
 | Study Guide | Main learning text: 9 topics with explanations, figures, self-checks, glossary, practice exam with answers | [Study-Guide.md](Study-Guide.md) |
 | Topic notes | Detailed notes for each topic, with worked examples, activities and answers | [docs/](docs/) (01–09) |
 | Test Bank | 100 questions (True/False, multiple choice, matching, figure-based, open-ended) with answer key | [Test-Bank.md](Test-Bank.md) |
-| PDF of all Markdown | README + 9 topics + Study Guide + Test Bank in one file | [pdf/AI-Overview-Final-Markdown-Content.pdf](pdf/AI-Overview-Final-Markdown-Content.pdf) |
+| PDF of all Markdown | README + 9 topics + Study Guide + Test Bank in one file | [AI-Overview-Final-Markdown-Content.pdf](AI-Overview-Final-Markdown-Content.pdf) |
 | PPT Slides | 39 slides for classroom teaching | [旺仔牛奶_Stage3_FinalPPT.pptx](旺仔牛奶_Stage3_FinalPPT.pptx) |
 | Video Tutorial | Animated video tutorial | Submitted under the Video Tutorial assignment (not stored in this repository) |
 
@@ -107,9 +107,7 @@ Study-Guide.md                 main learning text (Topics 1–9)
 Test-Bank.md                   100 questions with answer key
 docs/                          detailed notes, one file per topic (01–09)
 images/                        all pictures used in the Markdown files
-  study-guide/                 figures of the Study Guide
-  test-bank/                   figures of the Test Bank
-pdf/                           PDF copy of all Markdown content
+AI-Overview-Final-Markdown-Content.pdf   PDF copy of all Markdown content
 旺仔牛奶_Stage3_FinalPPT.pptx    slides
 ```
 
@@ -124,7 +122,7 @@ All images are stored in `images/` and linked with relative paths, so the Markdo
 | Version | Stage 3 final (30 November 2026) |
 | Latest commit | *(write the commit ID here after the final upload)* |
 | Shared Markdown content (README, 9 topics, Study Guide, Test Bank) | Complete |
-| PDF of the Markdown content | Complete – `pdf/AI-Overview-Final-Markdown-Content.pdf` |
+| PDF of the Markdown content | Complete – `AI-Overview-Final-Markdown-Content.pdf` |
 | PPT Slides | Complete – in this repository and submitted under the PPT assignment |
 | Video Tutorial | Complete – submitted under the Video Tutorial assignment (video files are not stored here) |
 
