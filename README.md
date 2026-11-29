@@ -79,7 +79,7 @@ The module combines different learning methods to make AI concepts easier to und
 |---|---|---|
 | Study Guide | Detailed learning materials for beginners | [Explore](./Study-Guide.md/) |
 | Test Bank | Practice questions and answer explanations | [Explore](./Test-Bank.md/) |
-| PDF Versions | Study Guide and Test Bank PDFs | [Markdown PDF](./pdf/AI-Overview-Final-Markdown-Content.pdf) · [Study Guide PDF](./pdf/AI-Overview-Study-Guide.pdf) · [Test Bank PDF](./pdf/AI-Overview-Test-Bank.pdf) |
+| PDF Versions | Study Guide and Test Bank PDFs | [Study Guide PDF](./pdf/AI-Overview-Study-Guide.pdf) · [Test Bank PDF](./pdf/AI-Overview-Test-Bank.pdf) |
 | PPT Slides | Presentation materials | [Explore](.(AI_Overview_Presentation_v5_red.pptx)) |
 | Video Tutorials | Video lessons and demonstrations | [Explore](./Video-Tutorials/) |
 | Supplements | Additional learning activities | [Explore](./Supplements/) |
